@@ -1,0 +1,130 @@
+{
+  "config": {
+    "system_id": "vanderpol_additive_process_noise_hermite_p2_v1",
+    "mu": 1.0,
+    "noise_std": 0.1,
+    "dt": 0.05,
+    "seed": 42,
+    "pce_degree": 2,
+    "train_trajectories": 1000,
+    "train_steps": 60,
+    "initial_range": [
+      -1.0,
+      1.0
+    ],
+    "statistic_names": [
+      "x1_mean",
+      "x1_std",
+      "x2_mean",
+      "x2_std"
+    ],
+    "test_initial": [
+      1.0,
+      0.3
+    ],
+    "test_steps": 60,
+    "mc_trajectories": 1000,
+    "n_rbf": 80,
+    "rbf_center_range": [
+      -1.0,
+      1.0
+    ],
+    "center_generation": "seeded_uniform_for_state_dimension_and_rbf_count",
+    "x1_std_range": [
+      0.0,
+      0.31
+    ],
+    "x2_std_range": [
+      0.0,
+      0.34
+    ],
+    "training_cache_statistics": "mean and variance; converted to standard deviation before EDMD",
+    "constant_mode": "fixed",
+    "residual_source": "",
+    "residual_reference_mode": "sde_only",
+    "residual_train_steps": null,
+    "edmd_fit_mode": "full",
+    "training_cache": "F:\\lliw\\Documents\\python\\MPC\\a_project2.1_ast\\advantage1_vdp\\training_pce_stats_p2_1000x60.npz"
+  },
+  "metrics": {
+    "pce_vs_mc": {
+      "mae": [
+        0.0022309088124876004,
+        0.002011242564984922,
+        0.00541152914742595,
+        0.0032845814531201377
+      ],
+      "max_error": [
+        0.006285110654495885,
+        0.004244194527801393,
+        0.01215397349584757,
+        0.008929820344265316
+      ]
+    },
+    "rollout_vs_pce": {
+      "mae": [
+        0.060238729671019765,
+        0.012069088818337879,
+        0.11903993354460388,
+        0.026815160398856504
+      ],
+      "max_error": [
+        0.17093325546843663,
+        0.07585783637081234,
+        0.6641121882682456,
+        0.08787545460461814
+      ]
+    },
+    "rollout_vs_mc": {
+      "mae": [
+        0.058844848643140206,
+        0.012361791423945268,
+        0.11901155113717182,
+        0.02577406012543669
+      ],
+      "max_error": [
+        0.16713774297771433,
+        0.07775565735091214,
+        0.6584360577149274,
+        0.0923489877440781
+      ]
+    },
+    "one_step_vs_pce": {
+      "mae": [
+        8.08651197016739e-09,
+        0.0004340277247456271,
+        0.0066092987155886625,
+        0.0037460653424092262
+      ],
+      "max_error": [
+        1.6273681513467864e-08,
+        0.0017854297718114809,
+        0.014192825773359896,
+        0.01691896025386591
+      ]
+    },
+    "negative_rollout_std_counts": [
+      0,
+      0
+    ],
+    "negative_one_step_std_counts": [
+      0,
+      0
+    ],
+    "negative_rollout_std_times_x1": [],
+    "negative_rollout_std_times_x2": [],
+    "negative_one_step_std_times_x1": [],
+    "negative_one_step_std_times_x2": [],
+    "training_std_inside_normalized_range": [
+      0.9910983606557378,
+      0.9911967213114754
+    ],
+    "training_std_normalized_max": [
+      1.4133329615646688,
+      1.3837469384118979
+    ],
+    "edmd_relative_residual": 0.01763856188955261,
+    "spectral_radius": 1.0556027186832189,
+    "fit_seconds": 0.979391900007613
+  }
+}

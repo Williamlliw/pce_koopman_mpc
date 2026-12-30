@@ -1,0 +1,7 @@
+Monte Carlo comparison: error norms at t = 100.00 s (mean +/- sample std); solve time is median (95th percentile).
+Fuel is mean initial-to-final mass loss. Violation rates are violating recorded steps / valid recorded steps (percent).
+        Algorithm          PositionError_m     VelocityError_m_per_s       SolveTime_ms       FuelConsumption_kg    AttitudeViolation_pct    HeightViolation_pct    ThrustViolation_pct
+    __________________    _________________    _____________________    __________________    __________________    _____________________    ___________________    ___________________
+
+    "PCE--Koopman MPC"    "3.426 +/- 0.321"      "0.150 +/- 0.085"      "4.820 (6.527)"             35.398                  1.1031                    0                   1.3297       
+    "PCE-NMPC"            "1.148 +/- 0.388"      "0.200 +/- 0.070"      "94.124 (146.499)"          32.379                 0.67005                    0                   1.5388       

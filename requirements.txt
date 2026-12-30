@@ -1,0 +1,6 @@
+# Versions used for the release validation environment.
+numpy==1.26.4
+scipy==1.16.2
+matplotlib==3.10.1
+casadi==3.7.0
+control==0.10.2

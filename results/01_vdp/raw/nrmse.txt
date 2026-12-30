@@ -1,0 +1,7 @@
+Reference: F:\lliw\Documents\python\MPC\a_project2.1_ast\advantage1_vdp\results_pce_std_covariance_20261123_113350\results.npz
+NRMSE denominator: each SDE MC series' max minus min over all saved time points
+Statistic       SDE range          PCE   Residual Koopman MC    PCE Koopman
+mean(x1)          2.96712   0.00101827              0.041476      0.0175838
+std(x1)          0.209138    0.0119119              0.247635      0.0571601
+mean(x2)          2.47999   0.00264781             0.0656381      0.0884747
+std(x2)          0.341802    0.0116664              0.133375       0.130529

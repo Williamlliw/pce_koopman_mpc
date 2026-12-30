@@ -1,0 +1,11 @@
+Monte Carlo status: completed; samples=1000; last time=10 s
+Constant-row max training residual: 3.09548e-06
+Final std x1: 3.08116 m
+Final std x2: 3.65806 m
+Final std x3: 3.07355 m
+Final std v1: 0.539659 m/s
+Final std v2: 0.634408 m/s
+Final std v3: 0.556856 m/s
+Final std m: 0.00279393 kg
+Final std phi: 0.0335296 rad
+Final std psi: 0.0338449 rad

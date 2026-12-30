@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+# Generated experiment runs; the tracked paper results and caches stay included.
+results/*/run_*/
+results/*/four_stat_run_*/
+results/*/results_*/
+results/*/validation_*/
+
+# Preserve the historical four-statistic result shipped with the paper data.
+!results/01_vdp/four_stat_run_20261217_213522/
+!results/01_vdp/four_stat_run_20261217_213522/**
+
+# Keep the full Monte Carlo result locally; exclude it from public releases.
+/results/03_hopper_closed_loop/pce_nmpc_koopman_monte_carlo.mat

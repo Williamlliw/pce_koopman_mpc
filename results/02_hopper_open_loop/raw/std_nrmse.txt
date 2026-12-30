@@ -1,0 +1,11 @@
+Standard deviation NRMSE over 201 common time points
+NRMSE = RMSE / (max(true system MC std) - min(true system MC std))
+State      MC std range      PCE-Koopman   Bilinear Koopman MC
+x1              2.07757       0.00830317               0.23255
+x2              2.39103        0.0447777              0.263389
+x3              2.51878        0.0143999              0.108228
+v1              0.36546        0.0203633              0.337643
+v2             0.414933        0.0700372              0.378888
+v3             0.436079        0.0104704              0.164951
+phi           0.0359086        0.0207989             0.0267065
+psi           0.0355252        0.0199942             0.0321698

@@ -1,0 +1,19 @@
+Training samples: 300000; diagnostic points: 10
+Both models use trajectory IDs 0..999, all 300 steps; cache data unchanged.
+Data: direct rocket SDE state transitions (not PCE means)
+Lift: 91 = 9 physical states + 80 RBF + 1/m + constant
+Training relative residual: 0.036150467
+full: rtol=6.062e-14, ranks=53..67/91, full-rank=0/10
+full: rtol=1e-12, ranks=49..62/91, full-rank=0/10
+full: rtol=1e-10, ranks=41..56/91, full-rank=0/10
+full: rtol=1e-08, ranks=34..47/91, full-rank=0/10
+dynamic: rtol=5.995e-14, ranks=53..67/90, full-rank=0/10
+dynamic: rtol=1e-12, ranks=49..62/90, full-rank=0/10
+dynamic: rtol=1e-10, ranks=41..56/90, full-rank=0/10
+dynamic: rtol=1e-08, ranks=34..47/90, full-rank=0/10
+Ranks use raw Kalman-matrix singular values in the existing normalized coordinates.
+Powers and scaling can make numerical ranks ill-conditioned; inspect tolerance sensitivity.
+The constant observable is fixed at 1; its perturbation is zero. Dynamic ranks omit it.
+An operating-point Jacobian need not be an equilibrium linearization.
+Rank deficiency of these linearizations does not prove nonlinear bilinear uncontrollability.
+Training residual alone does not establish open-loop prediction accuracy; use held-out trajectories.

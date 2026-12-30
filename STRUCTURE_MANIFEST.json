@@ -1,0 +1,1359 @@
+{
+  "description": "Release structure migration. Existing experiment results and training caches remain byte-identical. Original names below are provenance only.",
+  "protected_files": [
+    {
+      "path": "sim1_vdp/training_pce_covariance_p2_1000x60.npz",
+      "sha256": "78e047a51e64bd06729ff0d8fb6ec48d144377285886a4c71ae73b2827b813fb"
+    },
+    {
+      "path": "sim1_vdp/training_pce_stats_p2_10000x60.npz",
+      "sha256": "a67813d5712b62c2443462019a8a80b52be71dd73ead375ac7b70b961be67c28"
+    },
+    {
+      "path": "sim1_vdp/training_pce_stats_p2_1000x60.npz",
+      "sha256": "51d5de99812279916a81a8958294f473d1ac8a5a6346efd1608d1512a1283e4a"
+    },
+    {
+      "path": "sim2_hopper/training_dataset.npz",
+      "sha256": "2901bfdb6ba6e3d75136a8f5725a40e2629641b53dfa1338e10d6ee356ae2a0e"
+    },
+    {
+      "path": "sim2_hopper/training_dataset_sde.npz",
+      "sha256": "08dec7324dea039b5de6b996378181de5db30bc915393352714e7df1e2cf8a26"
+    },
+    {
+      "path": "sim3_mpc/training_dataset.npz",
+      "sha256": "2901bfdb6ba6e3d75136a8f5725a40e2629641b53dfa1338e10d6ee356ae2a0e"
+    },
+    {
+      "path": "results/export_existing_data.py",
+      "sha256": "d4dae4412e306f665343ef80b6f3b1fd81d50dc6184372d0e101ad537975826f"
+    },
+    {
+      "path": "results/render_pdf_preview.py",
+      "sha256": "496ef0a9008578f037e712251c59f44f9810873758056b62564fe8cf45845bd7"
+    },
+    {
+      "path": "results/01_vdp/plot_vdp_marginal_comparison.m",
+      "sha256": "7e65b9738ef8fb31ba03126a7a94f0003b6cf97d72dae85378c9f2e107e8ec01"
+    },
+    {
+      "path": "results/01_vdp/vdp_marginal_comparison.mat",
+      "sha256": "23d2db8df0499b82ba8ce5c72aeedcda06a8a22fe2f82ea41da2b9809c22401e"
+    },
+    {
+      "path": "results/01_vdp/vdp_marginal_comparison.pdf",
+      "sha256": "34b0c1e7fdb352f1c8b6552317cdf7afef777efae556593ca01c287132fb178a"
+    },
+    {
+      "path": "results/01_vdp/four_stat_run_20261217_213522/mean_std_comparison.png",
+      "sha256": "b273aa17f5748203e1249c4b123bbd6d750fa7b31fe150e2b9e2e25c43aa9e34"
+    },
+    {
+      "path": "results/01_vdp/four_stat_run_20261217_213522/one_step_comparison.png",
+      "sha256": "c48fdba7b727aa10d542797b7e89e632ad986746c759496080d0f5544737a47f"
+    },
+    {
+      "path": "results/01_vdp/four_stat_run_20261217_213522/results.npz",
+      "sha256": "bf02323a6e5851d64e898eee6167df83e644118b5de4d91b1bc6a766c24f0400"
+    },
+    {
+      "path": "results/01_vdp/four_stat_run_20261217_213522/summary.json",
+      "sha256": "e3d1bd3ead2088a65c5357ba559c59e56705b5b6eedd1e5d1c3e60df030179ff"
+    },
+    {
+      "path": "results/01_vdp/raw/nrmse.txt",
+      "sha256": "72f5d840ef85508c02dee9b8c5272d6b9579d23ae6ef37bd7b0e1f9327d1361b"
+    },
+    {
+      "path": "results/01_vdp/raw/results.npz",
+      "sha256": "d15c87735d874eacc219f9ae45d0df5888e9029bcba8cc27c38c62a9fab9ce6b"
+    },
+    {
+      "path": "results/01_vdp/raw/summary.json",
+      "sha256": "65d1473c9dd2b5b699d3352824a6eb48e15bcd52c4d7042b7bbdc85da6a5ca84"
+    },
+    {
+      "path": "results/02_hopper_open_loop/bilinear_validation_results.mat",
+      "sha256": "6b43a581b6781558dd5df6a5c7f42862e538ede5a487ddb424bf50b2af74f402"
+    },
+    {
+      "path": "results/02_hopper_open_loop/bilinear_validation_three_sigma.pdf",
+      "sha256": "8bd67acc52921c2042525511c591ac66814a93f496985717f63a7f415e17a9fc"
+    },
+    {
+      "path": "results/02_hopper_open_loop/hopper_std_comparison.mat",
+      "sha256": "30563b820ffb31ed8a7c4ecb724d05e5bd5e70fd11032b9b54fda91e4df14ef9"
+    },
+    {
+      "path": "results/02_hopper_open_loop/hopper_std_comparison.pdf",
+      "sha256": "959adb3586de5f9ccde67db8a61310dc8747c06a3bee2fbb2f3ef5d4c94a4c4f"
+    },
+    {
+      "path": "results/02_hopper_open_loop/plot_bilinear_validation.m",
+      "sha256": "9e50542614d1e137e4aac8d4a646aa7aacb4cb54ee2b649ea4bef69ed5d60aa2"
+    },
+    {
+      "path": "results/02_hopper_open_loop/plot_hopper_std_comparison.m",
+      "sha256": "93a8979417370f15781106f42a329fb64e61466e1dca3a4f22e64c85cc2ad813"
+    },
+    {
+      "path": "results/02_hopper_open_loop/raw/model.npz",
+      "sha256": "acef12b7ffb255cad248d67e5bc5184f29933f2e84ade3abe6d62f54ebdba21e"
+    },
+    {
+      "path": "results/02_hopper_open_loop/raw/monte_carlo.npz",
+      "sha256": "d48fd44850f8fdf77146e72ba60e3d6034cf096d600e29e91bc90bcbdb34b96f"
+    },
+    {
+      "path": "results/02_hopper_open_loop/raw/monte_carlo_summary.txt",
+      "sha256": "a02f501dfa8a2d61f931e2bb32ba99c119611b5885ed9eea843029f3fe09ce27"
+    },
+    {
+      "path": "results/02_hopper_open_loop/raw/pce_koopman_model.npz",
+      "sha256": "0f235d0a463b5f0b4b7653c33ba843c14d8cc2cdd2700396349570039c9ff5ae"
+    },
+    {
+      "path": "results/02_hopper_open_loop/raw/residual_covariance.npz",
+      "sha256": "b2fdae6145e5a491a83d6cd930f91f22f78ec8219713156521562c66b5b421ce"
+    },
+    {
+      "path": "results/02_hopper_open_loop/raw/std_nrmse.txt",
+      "sha256": "b3e69fc36ffaaf68cdc44cfdc6a55a32afd5df7a4dae8904fa5e5ec8a3618ef8"
+    },
+    {
+      "path": "results/02_hopper_open_loop/raw/summary.txt",
+      "sha256": "cc5ab8080fa1fc98c6c935efcc9e5dbe4cf1bb3a74cabacd4b2cd025d1000c5f"
+    },
+    {
+      "path": "results/02_hopper_open_loop/raw/three_way_comparison.npz",
+      "sha256": "53728c83697451c0529f53859e9d1f0aca246082319497a6d7fb16ed6749b30c"
+    },
+    {
+      "path": "results/03_hopper_closed_loop/pce_koopman_mpc_mc_states.pdf",
+      "sha256": "ee35cbeae4f630117cc0299f6b026ab1ee80dd7701ed1d0aa5c4046ca65a437d"
+    },
+    {
+      "path": "results/03_hopper_closed_loop/pce_nmpc_koopman_monte_carlo.mat",
+      "sha256": "bb57cffc10a4a32a9d19901f4b014fa204ffaa7323719cf7f42a66e0020fd8c5",
+      "optional_in_release": true
+    },
+    {
+      "path": "results/03_hopper_closed_loop/plot_monte_carlo_comparison.m",
+      "sha256": "51c2d52becb8e4bf5b80beb718de10b60b17782ec9f6b71b3d1254e6232c4630"
+    },
+    {
+      "path": "results/03_hopper_closed_loop/table.txt",
+      "sha256": "676206dda2f067c0f8d229488a339262f3d95b911053d5d2a2a2fd9c55138398"
+    }
+  ],
+  "source_moves": [
+    {
+      "from": "rocket.py",
+      "to": "pce_koopman_mpc/hopper.py"
+    },
+    {
+      "from": "rocket_pce.py",
+      "to": "pce_koopman_mpc/hopper_pce.py"
+    },
+    {
+      "from": "monte_carlo_class.py",
+      "to": "pce_koopman_mpc/monte_carlo.py"
+    },
+    {
+      "from": "pce_kp_bilinear/pce_kp_blnr.py",
+      "to": "pce_koopman_mpc/hopper_open_loop.py"
+    },
+    {
+      "from": "pce_kp_mpc/pce_kp_blnr.py",
+      "to": "pce_koopman_mpc/hopper_closed_loop.py"
+    },
+    {
+      "from": "pce_kp_mpc/mpc_obj.py",
+      "to": "pce_koopman_mpc/mpc.py"
+    },
+    {
+      "from": "baseline_comp/controller_protocol.py",
+      "to": "pce_koopman_mpc/controller_protocol.py"
+    },
+    {
+      "from": "baseline_comp/environment.py",
+      "to": "pce_koopman_mpc/environment.py"
+    },
+    {
+      "from": "baseline_comp/koopman_adapter.py",
+      "to": "pce_koopman_mpc/koopman_adapter.py"
+    },
+    {
+      "from": "baseline_comp/pce_nmpc_controller.py",
+      "to": "baselines/pce_nmpc_controller.py"
+    },
+    {
+      "from": "baseline_comp/single_trial.py",
+      "to": "sim3_mpc/single_trial.py"
+    },
+    {
+      "from": "baseline_comp/run_monte_carlo.py",
+      "to": "sim3_mpc/run_monte_carlo.py"
+    },
+    {
+      "from": "pce_kp_mpc/sim.py",
+      "to": "sim3_mpc/sim.py"
+    },
+    {
+      "from": "pce_kp_bilinear/sim_blnr.py",
+      "to": "sim2_hopper/sim_blnr.py"
+    },
+    {
+      "from": "pce_kp_bilinear/sim_comp.py",
+      "to": "sim2_hopper/sim_comp.py"
+    },
+    {
+      "from": "advantage1_vdp/quadratic_pce.py",
+      "to": "pce_koopman_mpc/vdp/quadratic_pce.py"
+    },
+    {
+      "from": "advantage1_vdp/statistical_koopman.py",
+      "to": "pce_koopman_mpc/vdp/statistical_koopman.py"
+    },
+    {
+      "from": "koopman_mpc/controller.py",
+      "to": "pce_koopman_mpc/koopman/controller.py"
+    },
+    {
+      "from": "koopman_mpc/model.py",
+      "to": "pce_koopman_mpc/koopman/model.py"
+    },
+    {
+      "from": "koopman_mpc/simulation.py",
+      "to": "pce_koopman_mpc/koopman/simulation.py"
+    },
+    {
+      "from": "koopman_mpc/utils.py",
+      "to": "pce_koopman_mpc/koopman/utils.py"
+    },
+    {
+      "from": "koopman_mpc/__init__.py",
+      "to": "pce_koopman_mpc/koopman/__init__.py"
+    },
+    {
+      "from": "advantage1_vdp/calculate_nrmse.py",
+      "to": "sim1_vdp/calculate_nrmse.py"
+    },
+    {
+      "from": "advantage1_vdp/compare_mixed_moments.py",
+      "to": "sim1_vdp/compare_mixed_moments.py"
+    },
+    {
+      "from": "advantage1_vdp/run_pce_koopman.py",
+      "to": "sim1_vdp/run_pce_koopman.py"
+    },
+    {
+      "from": "advantage1_vdp/vanderpol_koopman_mc.py",
+      "to": "sim1_vdp/vanderpol_koopman_mc.py"
+    },
+    {
+      "from": "advantage1_vdp/training_pce_covariance_p2_1000x60.npz",
+      "to": "sim1_vdp/training_pce_covariance_p2_1000x60.npz"
+    },
+    {
+      "from": "advantage1_vdp/training_pce_stats_p2_10000x60.npz",
+      "to": "sim1_vdp/training_pce_stats_p2_10000x60.npz"
+    },
+    {
+      "from": "advantage1_vdp/training_pce_stats_p2_1000x60.npz",
+      "to": "sim1_vdp/training_pce_stats_p2_1000x60.npz"
+    },
+    {
+      "from": "pce_kp_bilinear/training_dataset.npz",
+      "to": "sim2_hopper/training_dataset.npz"
+    },
+    {
+      "from": "pce_kp_bilinear/training_dataset_sde.npz",
+      "to": "sim2_hopper/training_dataset_sde.npz"
+    },
+    {
+      "from": "pce_kp_mpc/training_dataset.npz",
+      "to": "sim3_mpc/training_dataset.npz"
+    }
+  ],
+  "definition_audit": [
+    {
+      "source": "monte_carlo_class.py",
+      "definition": "Monte_Carlo_sim",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/monte_carlo.py"
+      ]
+    },
+    {
+      "source": "monte_carlo_class.py",
+      "definition": "make_linear_dynamics",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/monte_carlo.py"
+      ]
+    },
+    {
+      "source": "rocket.py",
+      "definition": "Hopper",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper.py"
+      ]
+    },
+    {
+      "source": "rocket_pce.py",
+      "definition": "HopperPCE",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_pce.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/calculate_nrmse.py",
+      "definition": "calculate",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/calculate_nrmse.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/calculate_nrmse.py",
+      "definition": "main",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/calculate_nrmse.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/compare_mixed_moments.py",
+      "definition": "load_or_generate_mixed",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/compare_mixed_moments.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/compare_mixed_moments.py",
+      "definition": "JointCoordinates",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/statistical_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/compare_mixed_moments.py",
+      "definition": "mean_absolute_error",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/compare_mixed_moments.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/compare_mixed_moments.py",
+      "definition": "normalized_four_error",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/compare_mixed_moments.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/compare_mixed_moments.py",
+      "definition": "train_and_propagate_residual",
+      "status": "identical body; explicit parameter interface",
+      "targets": [
+        "baselines/vdp_residual.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/compare_mixed_moments.py",
+      "definition": "make_plots",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/compare_mixed_moments.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/compare_mixed_moments.py",
+      "definition": "run",
+      "status": "reviewed: pass original experiment constants explicitly to the extracted baseline",
+      "targets": [
+        "sim1_vdp/compare_mixed_moments.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/quadratic_pce.py",
+      "definition": "QuadraticState",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/quadratic_pce.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/quadratic_pce.py",
+      "definition": "_outer",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/quadratic_pce.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/quadratic_pce.py",
+      "definition": "QuadraticVanDerPolPCE",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/quadratic_pce.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/run_pce_koopman.py",
+      "definition": "configuration",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/run_pce_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/run_pce_koopman.py",
+      "definition": "load_or_generate_training",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/run_pce_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/run_pce_koopman.py",
+      "definition": "find_residual_results",
+      "status": "reviewed: discover residual outputs in results/01_vdp",
+      "targets": [
+        "sim1_vdp/run_pce_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/run_pce_koopman.py",
+      "definition": "propagate_residual_reference",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/run_pce_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/run_pce_koopman.py",
+      "definition": "reference_mc",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/run_pce_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/run_pce_koopman.py",
+      "definition": "error_summary",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/run_pce_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/run_pce_koopman.py",
+      "definition": "make_plots",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/run_pce_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/run_pce_koopman.py",
+      "definition": "run",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim1_vdp/run_pce_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/statistical_koopman.py",
+      "definition": "VarianceCoordinates",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/statistical_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/statistical_koopman.py",
+      "definition": "variances_to_standard_deviations",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/statistical_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/statistical_koopman.py",
+      "definition": "StandardDeviationCoordinates",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/statistical_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/statistical_koopman.py",
+      "definition": "StatisticalKoopman",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/statistical_koopman.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/vanderpol_koopman_mc.py",
+      "definition": "drift",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/dynamics.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/vanderpol_koopman_mc.py",
+      "definition": "simulate",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/vdp/dynamics.py"
+      ]
+    },
+    {
+      "source": "advantage1_vdp/vanderpol_koopman_mc.py",
+      "definition": "main",
+      "status": "reviewed: output path moved to results/01_vdp; create parent directories",
+      "targets": [
+        "sim1_vdp/vanderpol_koopman_mc.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/controller_protocol.py",
+      "definition": "ControllerOutput",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/controller_protocol.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/controller_protocol.py",
+      "definition": "ControllerProtocol",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/controller_protocol.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/environment.py",
+      "definition": "EnvironmentStep",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/environment.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/environment.py",
+      "definition": "HopperEnvironment",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/environment.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/koopman_adapter.py",
+      "definition": "feedback_statistics_state",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman_adapter.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/koopman_adapter.py",
+      "definition": "KoopmanControllerAdapter",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman_adapter.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/pce_nmpc_controller.py",
+      "definition": "PceNmpcSolveError",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "baselines/pce_nmpc_controller.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/pce_nmpc_controller.py",
+      "definition": "PceNmpcController",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "baselines/pce_nmpc_controller.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "TrialPair",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "initial_state",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "build_plant",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "simulate_one_trial",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "_sample_variance",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "_allocate_trial_arrays",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "_insert_result",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "_add_statistics",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "_failure_record",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "save_mat_results",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/run_monte_carlo.py",
+      "definition": "main",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/run_monte_carlo.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/single_trial.py",
+      "definition": "SingleTrialResult",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/single_trial.py"
+      ]
+    },
+    {
+      "source": "baseline_comp/single_trial.py",
+      "definition": "run_single_trial",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/single_trial.py"
+      ]
+    },
+    {
+      "source": "koopman_mpc/controller.py",
+      "definition": "KoopmanMPC",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman/controller.py"
+      ]
+    },
+    {
+      "source": "koopman_mpc/model.py",
+      "definition": "EDMDResult",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman/model.py"
+      ]
+    },
+    {
+      "source": "koopman_mpc/model.py",
+      "definition": "BilinearEDMDResult",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman/model.py"
+      ]
+    },
+    {
+      "source": "koopman_mpc/model.py",
+      "definition": "KoopmanModel",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman/model.py"
+      ]
+    },
+    {
+      "source": "koopman_mpc/simulation.py",
+      "definition": "ClosedLoopResult",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman/simulation.py"
+      ]
+    },
+    {
+      "source": "koopman_mpc/simulation.py",
+      "definition": "simulate_closed_loop",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman/simulation.py"
+      ]
+    },
+    {
+      "source": "koopman_mpc/utils.py",
+      "definition": "discretize_system",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/koopman/utils.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "attitude_trigonometric_observables",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "inverse_physical_mass_observable",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "HopperPCELift",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "statistics_state",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "initial_statistics_state",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "build_hopper_koopman_model",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "HopperPCETrainingDynamics",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "generate_hopper_training_data",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/pce_kp_blnr.py",
+      "definition": "normalize_hopper_training_data",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "load_or_generate_training_data",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/training_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "train_koopman_model",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/training_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "rollout_koopman_prediction_in_model_coordinates",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/prediction.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "rollout_koopman_prediction",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/prediction.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "simulate_comparison",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "print_error_summary",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "reference_normalized_rmse",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "grouped_reference_normalized_rmse",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "print_nrmse_summary",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "fit_velocity_scale_factors",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "print_velocity_scale_regression",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "plot_comparison",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "plot_normalized_velocity_comparison",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "save_comparison_mat",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "parse_args",
+      "status": "reviewed: plot defaults use the timestamped output directory",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_blnr.py",
+      "definition": "main",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_blnr.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "training_subset_indices",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_comp.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "load_or_generate_sde_data",
+      "status": "reviewed: new hopper metadata identifier; accept the historical cache identifier without rewriting it",
+      "targets": [
+        "baselines/hopper_residual.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "MeanLift",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "baselines/hopper_residual.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "build_mean_model",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "baselines/hopper_residual.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "local_jacobians",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "baselines/hopper_residual.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "controllability_spectrum",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_comp.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "residual_statistics",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "baselines/hopper_residual.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "save_transition_spectra",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_comp.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "comparison_references",
+      "status": "reviewed: prediction function now imported directly from the reusable algorithm package",
+      "targets": [
+        "sim2_hopper/sim_comp.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "simulate_residual_noise",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_comp.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "write_std_nrmse",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_comp.py"
+      ]
+    },
+    {
+      "source": "pce_kp_bilinear/sim_comp.py",
+      "definition": "main",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim2_hopper/sim_comp.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "GaussianChanceConstraintBounds",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "normalized_thrust_chance_constraint",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "MPCSolveError",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "HopperMPCDefinition",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "hopper_mpc_definition",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "effective_input_matrix",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "normalized_hover_input",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "PreparedBilinearInput",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "_real_array",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "hopper_prediction_mappings",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "HopperKoopmanMPC",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/mpc_obj.py",
+      "definition": "build_hopper_mpc",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/mpc.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "attitude_trigonometric_observables",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "inverse_physical_mass_observable",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "HopperPCELift",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "statistics_state",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "initial_statistics_state",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "build_hopper_koopman_model",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "HopperPCETrainingDynamics",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "generate_hopper_training_data",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/pce_kp_blnr.py",
+      "definition": "normalize_hopper_training_data",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/hopper_closed_loop.py",
+        "pce_koopman_mpc/hopper_open_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "HopperMPCResult",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "feedback_statistics_state",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "load_or_generate_training_data",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/training_closed_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "train_koopman_model",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "pce_koopman_mpc/training_closed_loop.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "run_closed_loop",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "save_result",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "print_final_state",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "save_result_mat",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "plot_result",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "_parse_arguments",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    },
+    {
+      "source": "pce_kp_mpc/sim.py",
+      "definition": "main",
+      "status": "identical AST after module/name changes",
+      "targets": [
+        "sim3_mpc/sim.py"
+      ]
+    }
+  ],
+  "retired_package_initializers": [
+    "baseline_comp/__init__.py",
+    "pce_kp_mpc/__init__.py"
+  ],
+  "validation": {
+    "python": "3.11.11",
+    "original_result_and_cache_files": 36,
+    "vdp_main_reference_arrays_max_absolute_difference": 0.0,
+    "paired_mpc_before_after_max_absolute_difference": {
+      "koopman_true_states": 0.0,
+      "koopman_commanded_inputs": 0.0,
+      "koopman_actual_thrust": 0.0,
+      "pce_nmpc_true_states": 0.0,
+      "pce_nmpc_commanded_inputs": 0.0,
+      "pce_nmpc_actual_thrust": 0.0
+    },
+    "mc_smoke": {
+      "paired_trials": 2,
+      "steps_per_trial": 3,
+      "workers": 2,
+      "training_trajectories": 1000,
+      "training_steps": 300,
+      "horizon": 40,
+      "full_1000_trial_run": false
+    }
+  },
+  "release_exclusions": [
+    {
+      "path": "results/03_hopper_closed_loop/pce_nmpc_koopman_monte_carlo.mat",
+      "size_bytes": 495340427,
+      "sha256": "bb57cffc10a4a32a9d19901f4b014fa204ffaa7323719cf7f42a66e0020fd8c5",
+      "local_copy_retained": true,
+      "reason": "Large historical closed-loop raw result excluded from the public Git history."
+    }
+  ]
+}
